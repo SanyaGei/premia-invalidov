@@ -6,10 +6,10 @@ const nominations = [
         description: "За лучший вокал и музыкальные таланты",
         icon: "fas fa-microphone-alt",
         candidates: [
-            { id: 1, name: "Ян", photo: "images/Yan.jpg", description: "Мастер караоке", votes: 666 },
-            { id: 2, name: "Андрей", photo: "images/Andrey.jpg", description: "Амбасадор AI", votes: 666 },
-            { id: 3, name: "Graz'zt", photo: "images/Grazzt.jpg", description: "Гитарист от бога", votes: 666 },
-            { id: 4, name: "Frige Man", photo: "images/Fridge.jpg", description: "Легенда андертейла", votes: 666 }
+            { id: 1, name: "Ян", photo: "images/Yan.jpg", description: "Мастер караоке", votes: 0 },
+            { id: 2, name: "Андрей", photo: "images/Andrey.jpg", description: "Амбасадор AI", votes: 0 },
+            { id: 3, name: "Graz'zt", photo: "images/Grazzt.jpg", description: "Гитарист от бога", votes: 0 },
+            { id: 4, name: "Frige Man", photo: "images/Fridge.jpg", description: "Легенда андертейла", votes: 0 }
         ]
     },
 
@@ -19,12 +19,12 @@ const nominations = [
         description: "Лучший мем, созданный в чате",
         icon: "fas fa-images",
         candidates: [
-            { id: 5, name: "Концепт арт Ах", photo: "images/Ah.jpg", description: "Мем от Горохостера", votes: 666 },
-            { id: 6, name: "Птычко МистерБиист", photo: "images/Mr.jpg", description: "Ждём в AB Movie 3", votes: 666 },
-            { id: 7, name: "Вк.ру", photo: "images/Vk.jpg", description: "Фу, хуйня", votes: 666 },
-            { id: 8, name: "Ты меня дауном назвал?", photo: "images/Daun.jpg", description: "(((", votes: 666 },
-            { id: 9, name: "ИНИТИ СУКИН СЫН, ГДЕ БЛЯДСКИЕ КАТСЦЕНЫ?!", photo: "images/Cut.jpg", description: "А где?", votes: 666 },
-            { id: 10, name: "Дай отлизать)", photo: "images/Genry.jpg", description: "Эх, не дали", votes: 666 }
+            { id: 5, name: "Концепт арт Ах", photo: "images/Ah.jpg", description: "Мем от Горохостера", votes: 0 },
+            { id: 6, name: "Птычко МистерБиист", photo: "images/Mr.jpg", description: "Ждём в AB Movie 3", votes: 0 },
+            { id: 7, name: "Вк.ру", photo: "images/Vk.jpg", description: "Фу, хуйня", votes: 0 },
+            { id: 8, name: "Ты меня дауном назвал?", photo: "images/Daun.jpg", description: "(((", votes: 0 },
+            { id: 9, name: "ИНИТИ СУКИН СЫН, ГДЕ БЛЯДСКИЕ КАТСЦЕНЫ?!", photo: "images/Cut.jpg", description: "А где?", votes: 0 },
+            { id: 10, name: "Дай отлизать)", photo: "images/Genry.jpg", description: "Эх, не дали", votes: 0 }
         ]
     },
     {
@@ -33,10 +33,10 @@ const nominations = [
         description: "Самый мемный участник чата",
         icon: "fas fa-laugh-squint",
         candidates: [
-            { id: 11, name: "Инити", photo: "images/Inity.jpg", description: "Его имя один большой мем", votes: 666 },
-            { id: 12, name: "Горохостер", photo: "images/Goroh.jpg", description: "Ах", votes: 666 },
-            { id: 13, name: "Чел", photo: "images/Chel.jpg", description: "Попрошайка века", votes: 666 },
-            { id: 14, name: "Алексей", photo: "images/Cat.jpg", description: "Альфа-Самец чата", votes: 666 }
+            { id: 11, name: "Инити", photo: "images/Inity.jpg", description: "Его имя один большой мем", votes: 0 },
+            { id: 12, name: "Горохостер", photo: "images/Goroh.jpg", description: "Ах", votes: 0 },
+            { id: 13, name: "Чел", photo: "images/Chel.jpg", description: "Попрошайка века", votes: 0 },
+            { id: 14, name: "Алексей", photo: "images/Cat.jpg", description: "Альфа-Самец чата", votes: 0 }
         ]
     },
     {
@@ -45,10 +45,10 @@ const nominations = [
         description: "Главный имбецил чата",
         icon: "fas fa-user-ninja",
         candidates: [
-            { id: 15, name: "Инити", photo: "images/Inity.jpg", description: "Голубой петух", votes: 666 },
-            { id: 16, name: "Алексей", photo: "images/Cat.jpg", description: "Солнечный ребёнок", votes: 666 },
-            { id: 17, name: "Ян", photo: "images/Yan.jpg", description: "Солнечный ребёнок 2", votes: 666 },
-            { id: 18, name: "Генри", photo: "images/Genr.png", description: "135кг аутизма", votes: 666 }
+            { id: 15, name: "Инити", photo: "images/Inity.jpg", description: "Голубой петух", votes: 0 },
+            { id: 16, name: "Алексей", photo: "images/Cat.jpg", description: "Солнечный ребёнок", votes: 0 },
+            { id: 17, name: "Ян", photo: "images/Yan.jpg", description: "Солнечный ребёнок 2", votes: 0 },
+            { id: 18, name: "Генри", photo: "images/Genr.png", description: "135кг аутизма", votes: 0 }
         ]
     },
     {
@@ -57,11 +57,11 @@ const nominations = [
         description: "Самое эпичное противостояние",
         icon: "fas fa-fist-raised",
         candidates: [
-            { id: 19, name: "Чат против Генри", photo: "images/VsGen.jpg", description: "Разгром педофила", votes: 666 },
-            { id: 20, name: "Чат против Лин Фея", photo: "images/VsLin.jpg", description: "Предательство века", votes: 666 },
-            { id: 21, name: "David Shel против Smg", photo: "images/VsSmg.png", description: "Звезда против главного фаната", votes: 666 },
-            { id: 22, name: "Адольф против школьников из AB Russia, AB Media", photo: "images/VsAd.jpg", description: "Бой за здравый смысл", votes: 666 },
-            { id: 23, name: "Чат против Валеры/Мишели", photo: "images/VsVa.jpg", description: "Бой за здравый смысл 2", votes: 666 }
+            { id: 19, name: "Чат против Генри", photo: "images/VsGen.jpg", description: "Разгром педофила", votes: 0 },
+            { id: 20, name: "Чат против Лин Фея", photo: "images/VsLin.jpg", description: "Предательство века", votes: 0 },
+            { id: 21, name: "David Shel против Smg", photo: "images/VsSmg.png", description: "Звезда против главного фаната", votes: 0 },
+            { id: 22, name: "Адольф против школьников из AB Russia, AB Media", photo: "images/VsAd.jpg", description: "Бой за здравый смысл", votes: 0 },
+            { id: 23, name: "Чат против Валеры/Мишели", photo: "images/VsVa.jpg", description: "Бой за здравый смысл 2", votes: 0 }
         ]
     },
     {
@@ -70,10 +70,10 @@ const nominations = [
         description: "Лучший модератор чата",
         icon: "fas fa-user-shield",
         candidates: [
-            { id: 24, name: "David Shel", photo: "images/Monarch.jpg", description: "База", votes: 666 },
-            { id: 25, name: "Инити", photo: "images/Inity.jpg", description: "Путин", votes: 666 },
-            { id: 26, name: "Адольф Гитлер", photo: "images/Adolf.jpg", description: "Сурово и по делу", votes: 666 },
-            { id: 27, name: "juj", photo: "images/Rus.jpg", description: "Палач", votes: 666 }
+            { id: 24, name: "David Shel", photo: "images/Monarch.jpg", description: "База", votes: 0 },
+            { id: 25, name: "Инити", photo: "images/Inity.jpg", description: "Путин", votes: 0 },
+            { id: 26, name: "Адольф Гитлер", photo: "images/Adolf.jpg", description: "Сурово и по делу", votes: 0 },
+            { id: 27, name: "juj", photo: "images/Rus.jpg", description: "Палач", votes: 0 }
         ]
     },
 
@@ -83,10 +83,10 @@ const nominations = [
         description: "Самое эпичное исключение из чата",
         icon: "fas fa-ban",
         candidates: [
-            { id: 28, name: "Генри", photo: "images/Genr.png", description: "Дай отлизать)", votes: 666 },
-            { id: 29, name: "Лин Фей", photo: "images/Lin.jpg", description: "Куколд века", votes: 666 },
-            { id: 30, name: "Рома Жёлудь", photo: "images/Rom.jpg", description: "ЛГУНЬЯ!", votes: 666 },
-            { id: 31, name: "Ян", photo: "images/Yan.jpg", description: "Бешенство", votes: 666 }
+            { id: 28, name: "Генри", photo: "images/Genr.png", description: "Дай отлизать)", votes: 0 },
+            { id: 29, name: "Лин Фей", photo: "images/Lin.jpg", description: "Куколд века", votes: 0 },
+            { id: 30, name: "Рома Жёлудь", photo: "images/Rom.jpg", description: "ЛГУНЬЯ!", votes: 0 },
+            { id: 31, name: "Ян", photo: "images/Yan.jpg", description: "Бешенство", votes: 0 }
         ]
     },
     {
@@ -95,10 +95,10 @@ const nominations = [
         description: "Человек-икона, эталон участника",
         icon: "fas fa-star",
         candidates: [
-            { id: 32, name: "Frige Man", photo: "images/Fridge.jpg", description: "С нами с самого начала", votes: 666 },
-            { id: 33, name: "Инити", photo: "images/Inity.jpg", description: "Его знают все", votes: 666 },
-            { id: 34, name: "David Shel", photo: "images/Monarch.jpg", description: "Божество чата", votes: 666 },
-            { id: 35, name: "Андрей", photo: "images/Andrey.jpg", description: "Знаменитый творец", votes: 666 }
+            { id: 32, name: "Frige Man", photo: "images/Fridge.jpg", description: "С нами с самого начала", votes: 0 },
+            { id: 33, name: "Инити", photo: "images/Inity.jpg", description: "Его знают все", votes: 0 },
+            { id: 34, name: "David Shel", photo: "images/Monarch.jpg", description: "Божество чата", votes: 0 },
+            { id: 35, name: "Андрей", photo: "images/Andrey.jpg", description: "Знаменитый творец", votes: 0 }
         ]
     },
     {
@@ -107,9 +107,9 @@ const nominations = [
         description: "Лучший внешний вид в чате",
         icon: "fas fa-paint-brush",
         candidates: [
-            { id: 36, name: "Angry Birds Remastered", photo: "images/Birds.jpg", description: "Долгожданный долгострой", votes: 666 },
-            { id: 37, name: "Angry Piggies", photo: "images/Pigs.jpg", description: "Мод к 1 апреля", votes: 666 },
-            { id: 38, name: "Angry Birds Space Remastered", photo: "images/Space.jpg", description: "Завершение эпохи модов", votes: 666 }
+            { id: 36, name: "Angry Birds Remastered", photo: "images/Birds.jpg", description: "Долгожданный долгострой", votes: 0 },
+            { id: 37, name: "Angry Piggies", photo: "images/Pigs.jpg", description: "Мод к 1 апреля", votes: 0 },
+            { id: 38, name: "Angry Birds Space Remastered", photo: "images/Space.jpg", description: "Завершение эпохи модов", votes: 0 }
         ]
     },
     {
@@ -118,10 +118,10 @@ const nominations = [
         description: "Лучшее видео за год",
         icon: "fas fa-video",
         candidates: [
-            { id: 39, name: "Glass Invasion Lore #1,2,3", photo: "images/Lore.png", description: "Лор чата от Андрея", votes: 666 },
-            { id: 40, name: "Обзоры Леди Баг: Лондон, 6 сезон", photo: "images/Lb.png", description: "Обзоры от David Shel", votes: 666 },
-            { id: 41, name: "Трейлеры к модам", photo: "images/Ab.png", description: "Прогрев гоев", votes: 666 },
-            { id: 42, name: "Философский подкаст", photo: "images/Fil.png", description: "Легенды о великом", votes: 666 }
+            { id: 39, name: "Glass Invasion Lore #1,2,3", photo: "images/Lore.png", description: "Лор чата от Андрея", votes: 0 },
+            { id: 40, name: "Обзоры Леди Баг: Лондон, 6 сезон", photo: "images/Lb.png", description: "Обзоры от David Shel", votes: 0 },
+            { id: 41, name: "Трейлеры к модам", photo: "images/Ab.png", description: "Прогрев гоев", votes: 0 },
+            { id: 42, name: "Философский подкаст", photo: "images/Fil.png", description: "Легенды о великом", votes: 0 }
         ]
     },
     {
@@ -130,10 +130,10 @@ const nominations = [
         description: "Человек взлетевший за год",
         icon: "fas fa-user-graduate",
         candidates: [
-            { id: 43, name: "Чел", photo: "images/Chel.jpg", description: "А миня?", votes: 666 },
-            { id: 44, name: "Graz'zt", photo: "images/Grazzt.jpg", description: "Юный музыкант", votes: 666 },
-            { id: 45, name: "Горохостер", photo: "images/Goroh.jpg", description: "Юный творец", votes: 666 },
-            { id: 46, name: "Алексей", photo: "images/Cat.jpg", description: "Начал больше активить в этом году", votes: 666 }
+            { id: 43, name: "Чел", photo: "images/Chel.jpg", description: "А миня?", votes: 0 },
+            { id: 44, name: "Graz'zt", photo: "images/Grazzt.jpg", description: "Юный музыкант", votes: 0 },
+            { id: 45, name: "Горохостер", photo: "images/Goroh.jpg", description: "Юный творец", votes: 0 },
+            { id: 46, name: "Алексей", photo: "images/Cat.jpg", description: "Начал больше активить в этом году", votes: 0 }
         ]
     },
     {
@@ -142,10 +142,10 @@ const nominations = [
         description: "Самый незаметный, но ценный участник",
         icon: "fas fa-user-secret",
         candidates: [
-            { id: 47, name: "David", photo: "images/David.jpg", description: "Стал меньше писать", votes: 666 },
-            { id: 48, name: "Окаянный", photo: "images/Kant.jpg", description: "Наблюдатель из админ состава", votes: 666 },
-            { id: 49, name: "Nazar", photo: "images/Nazar.jpg", description: "Источник новостей по AB", votes: 666 },
-            { id: 50, name: "Delete", photo: "images/Delete.jpg", description: "По блату", votes: 666 }
+            { id: 47, name: "David", photo: "images/David.jpg", description: "Стал меньше писать", votes: 0 },
+            { id: 48, name: "Окаянный", photo: "images/Kant.jpg", description: "Наблюдатель из админ состава", votes: 0 },
+            { id: 49, name: "Nazar", photo: "images/Nazar.jpg", description: "Источник новостей по AB", votes: 0 },
+            { id: 50, name: "Delete", photo: "images/Delete.jpg", description: "По блату", votes: 0 }
         ]
     },
     {
@@ -154,10 +154,10 @@ const nominations = [
         description: "За лучший контент и креатив",
         icon: "fas fa-paint-brush",
         candidates: [
-            { id: 51, name: "Андрей", photo: "images/Andrey.jpg", description: "Множество артов и т.д.", votes: 666 },
-            { id: 52, name: "Frige Man", photo: "images/Fridge.jpg", description: "Множество артов и т.д.", votes: 666 },
-            { id: 53, name: "Горохостер", photo: "images/Goroh.jpg", description: "Множество артов и т.д.", votes: 666 },
-            { id: 54, name: "Араб", photo: "images/Arab.jpg", description: "Художник столетия", votes: 666 }
+            { id: 51, name: "Андрей", photo: "images/Andrey.jpg", description: "Множество артов и т.д.", votes: 0 },
+            { id: 52, name: "Frige Man", photo: "images/Fridge.jpg", description: "Множество артов и т.д.", votes: 0 },
+            { id: 53, name: "Горохостер", photo: "images/Goroh.jpg", description: "Множество артов и т.д.", votes: 0 },
+            { id: 54, name: "Араб", photo: "images/Arab.jpg", description: "Художник столетия", votes: 0 }
         ]
     },
     {
@@ -166,20 +166,20 @@ const nominations = [
         description: "Самый выдающийся участник мужского пола",
         icon: "fas fa-chess-king",
         candidates: [
-            { id: 55, name: "Павук", photo: "images/Frog.jpg", description: "42", votes: 666 },
-            { id: 56, name: "juj", photo: "images/Rus.jpg", description: "42", votes: 666 },
-            { id: 57, name: "Инити", photo: "images/Inity.jpg", description: "42", votes: 666 },
-            { id: 58, name: "David Shel", photo: "images/Monarch.jpg", description: "42", votes: 666 },
-            { id: 59, name: "Алексей", photo: "images/Cat.jpg", description: "42", votes: 666 },
-            { id: 60, name: "Frige Man", photo: "images/Fridge.jpg", description: "42", votes: 666 },
-            { id: 61, name: "Адольф Гитлер", photo: "images/Adolf.jpg", description: "42", votes: 666 },
-            { id: 62, name: "Чел", photo: "images/Chel.jpg", description: "42", votes: 666 },
-            { id: 63, name: "Андрей", photo: "images/Andrey.jpg", description: "42", votes: 666 },
-            { id: 64, name: "Горохостер", photo: "images/Goroh.jpg", description: "42", votes: 666 },
-            { id: 65, name: "David", photo: "images/David.jpg", description: "42", votes: 666 },
-            { id: 66, name: "Тенгиз", photo: "images/Ten.jpg", description: "42", votes: 666 },
-            { id: 67, name: "Окаянный", photo: "images/Kant.jpg", description: "42", votes: 666 },
-            { id: 68, name: "Nazar", photo: "images/Nazar.jpg", description: "42", votes: 666 }
+            { id: 55, name: "Павук", photo: "images/Frog.jpg", description: "42", votes: 0 },
+            { id: 56, name: "juj", photo: "images/Rus.jpg", description: "42", votes: 0 },
+            { id: 57, name: "Инити", photo: "images/Inity.jpg", description: "42", votes: 0 },
+            { id: 58, name: "David Shel", photo: "images/Monarch.jpg", description: "42", votes: 0 },
+            { id: 59, name: "Алексей", photo: "images/Cat.jpg", description: "42", votes: 0 },
+            { id: 60, name: "Frige Man", photo: "images/Fridge.jpg", description: "42", votes: 0 },
+            { id: 61, name: "Адольф Гитлер", photo: "images/Adolf.jpg", description: "42", votes: 0 },
+            { id: 62, name: "Чел", photo: "images/Chel.jpg", description: "42", votes: 0 },
+            { id: 63, name: "Андрей", photo: "images/Andrey.jpg", description: "42", votes: 0 },
+            { id: 64, name: "Горохостер", photo: "images/Goroh.jpg", description: "42", votes: 0 },
+            { id: 65, name: "David", photo: "images/David.jpg", description: "42", votes: 0 },
+            { id: 66, name: "Тенгиз", photo: "images/Ten.jpg", description: "42", votes: 0 },
+            { id: 67, name: "Окаянный", photo: "images/Kant.jpg", description: "42", votes: 0 },
+            { id: 68, name: "Nazar", photo: "images/Nazar.jpg", description: "42", votes: 0 }
         ]
     },
 
@@ -189,9 +189,9 @@ const nominations = [
         description: "Самая яркая участница чата",
         icon: "fas fa-crown",
         candidates: [
-            { id: 69, name: "Араб", photo: "images/Arab.jpg", description: "47", votes: 666 },
-            { id: 70, name: "Лимон", photo: "images/Lemon.jpg", description: "47", votes: 666 },
-            { id: 71, name: "Ян", photo: "images/Yan.jpg", description: "47", votes: 666 },
+            { id: 69, name: "Араб", photo: "images/Arab.jpg", description: "47", votes: 0 },
+            { id: 70, name: "Лимон", photo: "images/Lemon.jpg", description: "47", votes: 0 },
+            { id: 71, name: "Ян", photo: "images/Yan.jpg", description: "47", votes: 0 },
         ]
     }
 ];
@@ -497,4 +497,5 @@ style.textContent = `
 document.head.appendChild(style);
 
 // Добавляем кнопку сброса в консоль для тестирования
+
 console.log('Для сброса голосов введите: resetVotes()');
