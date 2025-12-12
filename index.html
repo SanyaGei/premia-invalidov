@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инвалиды года - Премия нашего чата</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Стили для таймера */
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .time-unit {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px 15px;
+            border-radius: 12px;
+            min-width: 100px;
+            border: 1px solid rgba(157, 78, 221, 0.3);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .time-value {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(157, 78, 221, 0.8);
+            line-height: 1;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .time-label {
+            font-size: 1rem;
+            color: #9d4edd;
+            margin-top: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .time-separator {
+            font-size: 2.5rem;
+            color: #9d4edd;
+            font-weight: 700;
+            margin-top: -20px;
+        }
+
+        /* Адаптивность для таймера */
+        @media (max-width: 768px) {
+            .time-unit {
+                min-width: 70px;
+                padding: 15px 10px;
+            }
+            
+            .time-value {
+                font-size: 2.5rem;
+            }
+            
+            .time-separator {
+                font-size: 1.8rem;
+                margin-top: -15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .countdown-timer {
+                gap: 8px;
+            }
+            
+            .time-unit {
+                min-width: 60px;
+                padding: 12px 8px;
+            }
+            
+            .time-value {
+                font-size: 2rem;
+            }
+            
+            .time-label {
+                font-size: 0.8rem;
+            }
+            
+            .time-separator {
+                font-size: 1.5rem;
+                margin-top: -10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Верхняя панель с логотипом -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="logo-top">
+                <div class="logo-image">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>ИНВАЛИДЫ 2025</h1>
+                    <p>премия года</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Главный контейнер -->
+    <div class="container main-container">
+        <!-- Шапка сайта -->
+        <header class="header">
+            <div class="header-content">
+                <h2 class="award-title">
+                    <i class="fas fa-trophy"></i>
+                    Премия чата
+                </h2>
+                <div class="timer">
+                    <p><i class="fas fa-clock"></i> Голосование открыто до: <span id="countdown">31 декабря 19:00</span></p>
+                    <p class="total-votes"><i class="fas fa-users"></i> Проголосовало: <span id="voted-count">0</span>/<span id="total-users">255</span></p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Блок с информацией о премии -->
+        <section class="award-info">
+            <h2><i class="fas fa-broadcast-tower"></i> Прямая трансляция премии</h2>
+            <div class="award-details">
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h3>Дата и время</h3>
+                        <p><strong>31 декабря 2025 года</strong> в <strong>19:00 по Москве</strong></p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h3>Трансляция на YouTube</h3>
+                        <p>Прямой эфир на канале <strong>David Shel</strong></p>
+                        <a href="https://youtube.com/@davidshel?si=sl1JTy8L28U8plMu" target="_blank" class="youtube-link">
+                            <i class="fab fa-youtube"></i> Перейти на канал
+                        </a>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h3>Что будет?</h3>
+                        <p>Объявление победителей во всех номинациях, специальные призы и награды</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Таймер обратного отсчета -->
+        <section class="countdown-section">
+            <h2><i class="fas fa-hourglass-half"></i> До начала премии осталось:</h2>
+            
+            <!-- Таймер в вашем стиле -->
+            <div class="countdown-timer">
+                <div class="time-unit">
+                    <div class="time-value" id="days">00</div>
+                    <div class="time-label">Дней</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">Часов</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Минут</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Секунд</div>
+                </div>
+            </div>
+            
+            <div class="countdown-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="countdown-progress"></div>
+                </div>
+                <div class="progress-text">
+                    <span>Прогресс до премии</span>
+                    <span id="progress-percent-text">0%</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок с правилами -->
+        <section class="rules">
+            <h2><i class="fas fa-info-circle"></i> Как голосовать?</h2>
+            <div class="rules-grid">
+                <div class="rule-item">
+                    <div class="rule-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>1 участник = 1 голос</h3>
+                    <p>В каждой номинации можно выбрать только одного победителя</p>
+                </div>
+                <div class="rule-item">
+                    <div class="rule-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Сроки голосования</h3>
+                    <p>Голосование активно до 31 декабря 19:00. Результаты в прямом эфире!</p>
+                </div>
+                <div class="rule-item">
+                    <div class="rule-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Честное голосование</h3>
+                    <p>Система защищена от накруток. Голосовать можно только один раз</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контейнер для номинаций -->
+        <main id="nominations-container">
+            <!-- Номинации будут загружаться здесь через JS -->
+            <div class="loading">
+                <div class="spinner">
+                    <div class="spinner-inner"></div>
+                </div>
+                <p>Загружаем номинации...</p>
+            </div>
+        </main>
+
+        <!-- Прогресс голосования -->
+        <section class="progress-section">
+            <h2><i class="fas fa-chart-line"></i> Прогресс голосования</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill" style="width: 0%">
+                    <div class="progress-shine"></div>
+                </div>
+            </div>
+            <div class="progress-stats">
+                <div class="stat-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <span class="stat-number" id="progress-percent">0</span>%
+                        <span class="stat-label">Завершено</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <span class="stat-number" id="nominations-left">15</span>
+                        <span class="stat-label">Осталось</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-trophy"></i>
+                    <div>
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Всего</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <div>
+                            <h3>ИНВАЛИДЫ ГОДА</h3>
+                            <p>Премия чата 2025</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Ежегодная премия для самых ярких, 
+                        неординарных и запоминающихся участников нашего чата.
+                        Результаты будут объявлены в прямом эфире на YouTube канале.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Трансляция премии</h4>
+                    <div class="broadcast-info">
+                        <p><i class="fas fa-calendar"></i> <strong>31 декабря 2025</strong></p>
+                        <p><i class="fas fa-clock"></i> <strong>19:00 по Москве</strong></p>
+                        <p><i class="fab fa-youtube"></i> <strong>Канал: David Shel</strong></p>
+                        <a href="https://youtube.com/@davidshel?si=0a2IS5mfCaX23d3R" target="_blank" class="youtube-btn">
+                            <i class="fab fa-youtube"></i> Смотреть на YouTube
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> По вопросам: @SMERTVOIA</p>
+                        <p><i class="fas fa-question-circle"></i> Техподдержка: Эдриан, нет!</p>
+                        <div class="social-links">
+                            <a href="https://t.me/+GtIbDIIAsDgzOTky" class="social-link"><i class="fab fa-telegram"></i></a>
+                            <a href="https://youtu.be/fDQ_gE2cWr0?si=vzxrPg6c_OsL9cHn" class="social-link"><i class="fab fa-vk"></i></a>
+                            <a href="https://discord.gg/YDbwKEnBT" class="social-link"><i class="fab fa-discord"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 Премия "Инвалиды года". Все права защищены.</p>
+                <p class="disclaimer">Голосование проводится среди участников чата. Результаты определяются большинством голосов.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно подтверждения -->
+    <div id="confirmation-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-vote-yea"></i>
+                </div>
+                <div>
+                    <h2>Подтвердите ваш голос</h2>
+                    <p class="modal-subtitle">Это важное решение!</p>
+                </div>
+                <span class="close-modal">&times;</span>
+            </div>
+            
+            <div class="modal-body">
+                <div class="vote-confirmation">
+                    <div class="nomination-highlight">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h3 id="nomination-name"></h3>
+                            <p>Номинация</p>
+                        </div>
+                    </div>
+                    
+                    <div class="candidate-selection">
+                        <div class="selection-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="candidate-highlight">
+                            <i class="fas fa-user"></i>
+                            <div>
+                                <h3 id="candidate-name"></h3>
+                                <p>Ваш выбор</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <h4>Внимание!</h4>
+                        <p>Это окончательное решение! После подтверждения изменить голос нельзя.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-buttons">
+                <button id="confirm-vote" class="btn-confirm">
+                    <i class="fas fa-check"></i> Подтвердить голос
+                </button>
+                <button id="cancel-vote" class="btn-cancel">
+                    <i class="fas fa-times"></i> Отменить
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Уведомление об успешном голосовании -->
+    <div id="success-toast" class="toast">
+        <div class="toast-content">
+            <div class="toast-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="toast-text">
+                <strong>Голос учтён!</strong>
+                <p>Ваш голос успешно сохранён</p>
+            </div>
+            <div class="toast-progress"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Скрипт таймера для вашего сайта
+        document.addEventListener('DOMContentLoaded', function() {
+            // Целевая дата: 31 декабря 2025, 19:00 (Москва)
+            const targetDate = new Date('December 31, 2025 19:00:00 GMT+0300').getTime();
+            
+            // Элементы DOM таймера
+            const daysElement = document.getElementById('days');
+            const hoursElement = document.getElementById('hours');
+            const minutesElement = document.getElementById('minutes');
+            const secondsElement = document.getElementById('seconds');
+            const countdownProgress = document.getElementById('countdown-progress');
+            const progressPercentText = document.getElementById('progress-percent-text');
+            
+            // Начальная дата отсчета: 1 января 2025, 00:00
+            const startDate = new Date('January 1, 2025 00:00:00 GMT+0300').getTime();
+            const totalDuration = targetDate - startDate;
+            
+            // Обновление таймера каждую секунду
+            const timerInterval = setInterval(function() {
+                // Текущее время (Москва)
+                const now = new Date().getTime();
+                
+                // Разница между целевой датой и текущим временем
+                const timeLeft = targetDate - now;
+                
+                // Если время истекло
+                if (timeLeft < 0) {
+                    clearInterval(timerInterval);
+                    daysElement.textContent = '00';
+                    hoursElement.textContent = '00';
+                    minutesElement.textContent = '00';
+                    secondsElement.textContent = '00';
+                    countdownProgress.style.width = '100%';
+                    progressPercentText.textContent = '100%';
+                    
+                    // Обновляем текст в шапке
+                    document.getElementById('countdown').textContent = 'Голосование завершено!';
+                    return;
+                }
+                
+                // Расчет дней, часов, минут и секунд
+                const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+                
+                // Отображение значений
+                daysElement.textContent = days < 10 ? '0' + days : days;
+                hoursElement.textContent = hours < 10 ? '0' + hours : hours;
+                minutesElement.textContent = minutes < 10 ? '0' + minutes : minutes;
+                secondsElement.textContent = seconds < 10 ? '0' + seconds : seconds;
+                
+                // Расчет и отображение прогресса
+                const timePassed = now - startDate;
+                const progress = Math.min((timePassed / totalDuration) * 100, 100);
+                countdownProgress.style.width = progress + '%';
+                progressPercentText.textContent = Math.round(progress) + '%';
+                
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
